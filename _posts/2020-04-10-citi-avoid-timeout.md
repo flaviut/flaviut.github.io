@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: []
 title: "Avoiding Citi's session timeout"
 ---

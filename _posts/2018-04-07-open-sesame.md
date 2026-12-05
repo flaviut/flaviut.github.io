@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hackathon, hackprinceton, hardware]
 title: 'Open Sesame: Unlock doors… with your face (HackPrinceton S18)'
 description: "Combining 3-d printing, Azure compute services, and Linux into a self-unlocking deadbolt"
@@ -13,9 +12,10 @@ At HackPrinceton this spring, Leon Wu, Imanuel Sonubi, Natasha
 Hanley, and I developed [a deadbolt that would automatically unlock the door
 when authorized users walk in front of the door][open-sesame]:
 
-{% include image.html
-    url="/assets/images/2018-04-07-open-sesame/final.jpg"
-    description="Our final project (minus the laptop, which is just a temporary subsitute for a webcam)" %}
+<figure>
+  <a href="/assets/images/2018-04-07-open-sesame/final.jpg"><img src="/assets/images/2018-04-07-open-sesame/final.min.jpg" alt="Our final project (minus the laptop, which is just a temporary subsitute for a webcam)"></a>
+  <figcaption>Our final project (minus the laptop, which is just a temporary subsitute for a webcam)</figcaption>
+</figure>
 
 I first got started with this API at [BuildGT 2018][], where Kevin Aiken
 brought up the idea of using facial recognition. Our project there, [Auto
@@ -40,9 +40,10 @@ a parametric CAD program, to be 3-d printed. Along with helping Leon with his
 first time using any CAD software, I made the bolts (blue) to hold the motor in
 and the fillet on the main frame (red):
 
-{% include image.html
-    url="/assets/images/2018-04-07-open-sesame/3d.png"
-    description="Render of our components." %}
+<figure>
+  <a href="/assets/images/2018-04-07-open-sesame/3d.png"><img src="/assets/images/2018-04-07-open-sesame/3d.min.png" alt="Render of our components."></a>
+  <figcaption>Render of our components.</figcaption>
+</figure>
 
 Of course, our design didn't actually work on the first try (although the 3d
 print was perfect on the first try!). We should have moved the motor about
@@ -68,19 +69,24 @@ static site, which greatly simplified our deployment since there was no
 database or backend. We did have to have the [azure secret keys][secret] on the
 frontend, but hey, it's just gonna run on my machine and I trust me.
 
-{% include image.html
-    url="/assets/images/2018-04-07-open-sesame/mp.png"
-    description="By the time I wrote this, the data was destroyed and the keys
-    invalidated, so you'll have to pretend this page is filled in." %}
+<figure>
+  <a href="/assets/images/2018-04-07-open-sesame/mp.png"><img src="/assets/images/2018-04-07-open-sesame/mp.min.png" alt="By the time I wrote this, the data was destroyed and the keys
+    invalidated, so you&#x27;ll have to pretend this page is filled in."></a>
+  <figcaption>By the time I wrote this, the data was destroyed and the keys
+    invalidated, so you&#x27;ll have to pretend this page is filled in.</figcaption>
+</figure>
 
-{% include image.html
-    url="/assets/images/2018-04-07-open-sesame/au.png"
-    description="The page for adding a new user looks just fine though!" %}
+<figure>
+  <a href="/assets/images/2018-04-07-open-sesame/au.png"><img src="/assets/images/2018-04-07-open-sesame/au.min.png" alt="The page for adding a new user looks just fine though!"></a>
+  <figcaption>The page for adding a new user looks just fine though!</figcaption>
+</figure>
 
-{% include image.html
-    url="/assets/images/2018-04-07-open-sesame/art.jpg"
-    description="Bonus picture: Mount Vesuvius and the Bay of Naples, as
-    displayed at the Princeton University Art Museum." %}
+<figure>
+  <a href="/assets/images/2018-04-07-open-sesame/art.jpg"><img src="/assets/images/2018-04-07-open-sesame/art.min.jpg" alt="Bonus picture: Mount Vesuvius and the Bay of Naples, as
+    displayed at the Princeton University Art Museum."></a>
+  <figcaption>Bonus picture: Mount Vesuvius and the Bay of Naples, as
+    displayed at the Princeton University Art Museum.</figcaption>
+</figure>
 
 [on github]: https://github.com/flaviut/hackprinceton-s2018
 [jv-code]: https://github.com/joelvardy/javascript-image-upload

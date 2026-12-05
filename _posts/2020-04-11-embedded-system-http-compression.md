@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, http, performance]
 title: "Performance of HTTP compression in embedded systems"
 ---
@@ -222,9 +221,9 @@ plt.show()
 ```
 
 
-{% include image.html
-    url="/assets/images/2020-04-11-embedded-system-http-compression/output_4_0.svg"
-    description="" %}
+<figure>
+  <a href="/assets/images/2020-04-11-embedded-system-http-compression/output_4_0.svg"><img src="/assets/images/2020-04-11-embedded-system-http-compression/output_4_0.svg" alt=""></a>
+</figure>
 
 
 ## Network Performance
@@ -494,9 +493,9 @@ plt.show()
 ```
 
 
-{% include image.html
-    url="/assets/images/2020-04-11-embedded-system-http-compression/output_8_0.svg"
-    description="" %}
+<figure>
+  <a href="/assets/images/2020-04-11-embedded-system-http-compression/output_8_0.svg"><img src="/assets/images/2020-04-11-embedded-system-http-compression/output_8_0.svg" alt=""></a>
+</figure>
 
 
 
@@ -527,9 +526,9 @@ plt.show()
 ```
 
 
-{% include image.html
-    url="/assets/images/2020-04-11-embedded-system-http-compression/output_9_0.svg"
-    description="" %}
+<figure>
+  <a href="/assets/images/2020-04-11-embedded-system-http-compression/output_9_0.svg"><img src="/assets/images/2020-04-11-embedded-system-http-compression/output_9_0.svg" alt=""></a>
+</figure>
 
 
 ## Conclusion

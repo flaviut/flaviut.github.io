@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, embedded, teardown]
 title: "ATorch DL24 electronic load method of operation"
 ---

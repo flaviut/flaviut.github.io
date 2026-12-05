@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [linux, hid, hardware, driver]
 title: "Understanding scrolling and hi-res scrolling on Linux"
 ---

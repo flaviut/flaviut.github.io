@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware]
 title: "KiCad footprints from drawings"
 ---
@@ -17,22 +16,25 @@ dimensioned polygons easy, and that's FreeCAD.
 The first step in the process is to get the drawing from the datasheet and into
 FreeCAD, where you can then sketch over it.
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.png"
-    description="Create a new FreeCAD file" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.min.png" alt="Create a new FreeCAD file"></a>
+  <figcaption>Create a new FreeCAD file</figcaption>
+</figure>
 
 So, grab a screenshot of the drawing, and create a new FreeCAD file.
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.png"
-    description="1: image mode selector; 2: import image button; 3: re-scale image button" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.min.png" alt="1: image mode selector; 2: import image button; 3: re-scale image button"></a>
+  <figcaption>1: image mode selector; 2: import image button; 3: re-scale image button</figcaption>
+</figure>
 
 Then, switch into Image mode (1), and import the image (2). Select the image
 from your filesytem.
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.png"
-    description="Default settings are fine here" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.min.png" alt="Default settings are fine here"></a>
+  <figcaption>Default settings are fine here</figcaption>
+</figure>
 
 The default settings on the "Choose orientation" dialog are fine.
 
@@ -40,9 +42,10 @@ Then, we need to re-scale the image in order to get it to scale, so that we
 save some work later when we add dimensions. Press the "Scale image" button
 (3), and draw the red line across the largest dimensioned line in the drawing.
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.png"
-    description="Image dimension entry form" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.min.png" alt="Image dimension entry form"></a>
+  <figcaption>Image dimension entry form</figcaption>
+</figure>
 
 Once you've drawn the thin red line across the drawing, enter the length of the
 line into the dialog that comes up and press Ok. You may be prompted to "Select
@@ -51,9 +54,10 @@ left side-pane.
 
 ## Sketching the footprint
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.png"
-    description="1: sketcher mode selector; 2: create a new sketch" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.min.png" alt="1: sketcher mode selector; 2: create a new sketch"></a>
+  <figcaption>1: sketcher mode selector; 2: create a new sketch</figcaption>
+</figure>
 
 Enter "Sketcher" mode (2) in order to draw the footprint. Then create a new
 sketch (2), accepting the default options for the orientation.
@@ -87,17 +91,19 @@ KiCad.
 
 ## Importing into KiCad
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.png"
-    description="KiCad pad settings dialog" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.min.png" alt="KiCad pad settings dialog"></a>
+  <figcaption>KiCad pad settings dialog</figcaption>
+</figure>
 
 Set up the pad that you'll be creating in KiCad. Create a new Pad with the "Pad
 type" set to "SMD", and the "Shape" to "Custom (Rect. Anchor)". Navigate to the
 "Custom Shape Primitives" tab.
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.png"
-    description="Custom pad shape configuration" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.min.png" alt="Custom pad shape configuration"></a>
+  <figcaption>Custom pad shape configuration</figcaption>
+</figure>
 
 Then press "Add Primitive", and add a new "Polygon" primitive.
 
@@ -107,9 +113,10 @@ modified in a text editor.
 
 ### Manually type it in
 
-{% include image.html
-    url="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.png"
-    description="Manually type in the points" %}
+<figure>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.min.png" alt="Manually type in the points"></a>
+  <figcaption>Manually type in the points</figcaption>
+</figure>
 
 If you only have a few points, the easiest solution would be to just type in
 the points. This will work just fine, but isn't practical once you reach a

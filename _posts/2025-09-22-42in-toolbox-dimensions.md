@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [ ]
 title: "42 in Harbor Freight toolbox dimensions"
 ---

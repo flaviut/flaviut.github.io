@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, embedded]
 title: "Sony A7 camera power consumption"
 ---
@@ -10,9 +9,10 @@ I don't have a Sony A7ii camera, but I do have an earlier model, the Sony A7, an
 
 The setup:
 
-{% include image.html
-    url="/assets/images/2022-08-20-sony-a7-power-draw/setup.jpg"
-    description="A photo of the test setup" %}
+<figure>
+  <a href="/assets/images/2022-08-20-sony-a7-power-draw/setup.jpg"><img src="/assets/images/2022-08-20-sony-a7-power-draw/setup.min.jpg" alt="A photo of the test setup"></a>
+  <figcaption>A photo of the test setup</figcaption>
+</figure>
 
 - 2 multimeters, one measuring current, one measuring voltage
 - External battery pack, 2x LG INR18650HG2 in series

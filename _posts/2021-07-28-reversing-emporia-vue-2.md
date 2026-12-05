@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [embedded, hardware, iot, reverse engineering]
 title: "Reverse-engineering the Emporia Vue 2"
 ---
@@ -25,12 +24,14 @@ sending my data to their cloud or installing their app on my phone.
 So the only way to get that data is to reverse-engineer the board and modify
 the software to do what I need to get the data into Home Assistant.
 
-{% include image.html
-    url="/assets/images/2021-07-28-reversing-emporia-vue-2/front.jpg"
-    description="Photo of the front of the board, click for high-res" %}
-{% include image.html
-    url="/assets/images/2021-07-28-reversing-emporia-vue-2/back.jpg"
-    description="Photo of the back of the board, click for high-res" %}
+<figure>
+  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/front.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/front.min.jpg" alt="Photo of the front of the board, click for high-res"></a>
+  <figcaption>Photo of the front of the board, click for high-res</figcaption>
+</figure>
+<figure>
+  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/back.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/back.min.jpg" alt="Photo of the back of the board, click for high-res"></a>
+  <figcaption>Photo of the back of the board, click for high-res</figcaption>
+</figure>
 
 The following are my mostly-chronological notes about how I got into this
 thing. They're posted in the hope that they'll be useful to other folks trying

@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [linux, networking]
 title: "Fixing broken name resolution after sleep"
 ---

@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [nim, linux, continuous-integration]
 title: Using Nim with CircleCI
 description: "Using CircleCI and the Nim programming language to do continuous integration"

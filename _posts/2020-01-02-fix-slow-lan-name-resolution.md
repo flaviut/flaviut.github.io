@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [linux, networking]
 title: "Fix Slow Local Name Resolution"
 ---

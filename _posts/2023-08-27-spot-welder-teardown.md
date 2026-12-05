@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [ hardware, embedded, teardown ]
 title: "Low cost digital spot welder teardown & review"
 ---
@@ -12,13 +11,15 @@ spot welders that does exactly that.
 It has a 2-layer board, and it's obvious it's been through quite a few testing and optimization
 iterations.
 
-{% include image.html
-url="/assets/images/2023-08-27-spot-welder-teardown/front.jpg"
-description="The front of the main circuit board" %}
+<figure>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/front.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/front.min.jpg" alt="The front of the main circuit board"></a>
+  <figcaption>The front of the main circuit board</figcaption>
+</figure>
 
-{% include image.html
-url="/assets/images/2023-08-27-spot-welder-teardown/back.jpg"
-description="The back of the main circuit board" %}
+<figure>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/back.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/back.min.jpg" alt="The back of the main circuit board"></a>
+  <figcaption>The back of the main circuit board</figcaption>
+</figure>
 
 Selected part numbers:
 
@@ -47,9 +48,10 @@ suspect this device would be quite hackable.
 There are two battery cells in parallel. They are unmarked, but the listing claims 5Ah total, which
 would come out to 2.5Ah per cell. The actual capacity seems to match the advertised capacity.
 
-{% include image.html
-url="/assets/images/2023-08-27-spot-welder-teardown/capacity.png"
-description="Capacity test graph" %}
+<figure>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/capacity.png"><img src="/assets/images/2023-08-27-spot-welder-teardown/capacity.min.png" alt="Capacity test graph"></a>
+  <figcaption>Capacity test graph</figcaption>
+</figure>
 
 The missing 350mAh is reasonable, since these tests are typically done at a 0.2C discharge rate
 (0.5A), while I did my testing at 0.4C or 1A.

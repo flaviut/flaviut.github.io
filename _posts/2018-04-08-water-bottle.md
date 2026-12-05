@@ -1,12 +1,12 @@
 ---
-layout: post
 tags: [hackathon, hackgsu, hardware]
 title: "Forgot to fill your water bottle? Have your phone remind you! (HackGSU S18)"
 ---
 
-{% include image.html
-    url="/assets/images/2018-04-08-water-bottle/final.jpg"
-    description="Our incredibly polished final product." %}
+<figure>
+  <a href="/assets/images/2018-04-08-water-bottle/final.jpg"><img src="/assets/images/2018-04-08-water-bottle/final.min.jpg" alt="Our incredibly polished final product."></a>
+  <figcaption>Our incredibly polished final product.</figcaption>
+</figure>
 
 ## How it works
 
@@ -24,9 +24,10 @@ So far, we've shown that the capacitance will change with the water level. But
 how can we measure capacitance? The only way to do that is to charge the
 capacitor up, and measure how long it takes to discharge.
 
-{% include image.html
-    url="/assets/images/2018-04-08-water-bottle/drawing.svg"
-    description="Diagram of the bottle." %}
+<figure>
+  <a href="/assets/images/2018-04-08-water-bottle/drawing.svg"><img src="/assets/images/2018-04-08-water-bottle/drawing.svg" alt="Diagram of the bottle."></a>
+  <figcaption>Diagram of the bottle.</figcaption>
+</figure>
 
 So that's what we did. We used [Paul Badger's Capacitive Sensing
 Library][cap-lib], but here's the procedure:

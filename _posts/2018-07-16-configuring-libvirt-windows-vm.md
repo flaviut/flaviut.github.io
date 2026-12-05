@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [virtualization, linux, windows, libvirt]
 title: 'Configuring a libvirt Windows VM'
 ---

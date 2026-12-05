@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, teardown]
 title: "Reverse Engineering Milwaukee M12 Battery Packs"
 ---
@@ -10,9 +9,10 @@ are actually 1kΩ.
 I was curious about what the insides of Milwaukee's M12 battery packs look
 like, and it turns out it's fairly simple:
 
-{% include image.html
-    url="/assets/images/2019-12-27-reverse-engineering-milwaukee-m12/schematic.svg"
-    description="Schematic for the M12 battery pack" %}
+<figure>
+  <a href="/assets/images/2019-12-27-reverse-engineering-milwaukee-m12/schematic.svg"><img src="/assets/images/2019-12-27-reverse-engineering-milwaukee-m12/schematic.svg" alt="Schematic for the M12 battery pack"></a>
+  <figcaption>Schematic for the M12 battery pack</figcaption>
+</figure>
 
 There's some things that aren't visible from the schematic:
 

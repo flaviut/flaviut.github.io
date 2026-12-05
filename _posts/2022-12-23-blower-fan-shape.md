@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, fluid-dynamics, fan, coffee]
 title: "Designing a fan for a coffee roaster"
 ---
@@ -11,9 +10,10 @@ roasts, but I'd like to just set it and let it run.
 The popcorn popper's fan is a small impeller on a 12V DC motor. The heating
 element is used as a voltage divider to supply the motor.
 
-{% include image.html
-url="/assets/images/2022-12-23-blower-fan-shape/original.jpg"
-description="The original impeller and (damaged) fan housing" %}
+<figure>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/original.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/original.min.jpg" alt="The original impeller and (damaged) fan housing"></a>
+  <figcaption>The original impeller and (damaged) fan housing</figcaption>
+</figure>
 
 My first attempt was a propeller using [the Multipropv6.scad tool][multipropv6]
 and the [goe244-il airfoil][goe244-il]. This came out far too small, had too
@@ -23,16 +23,18 @@ fine a pitch, and details too difficult to print.
 
 [goe244-il]: http://airfoiltools.com/airfoil/details?airfoil=goe244-il
 
-{% include image.html
-url="/assets/images/2022-12-23-blower-fan-shape/rev1.jpg"
-description="The first attempt at a propeller" %}
+<figure>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/rev1.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev1.min.jpg" alt="The first attempt at a propeller"></a>
+  <figcaption>The first attempt at a propeller</figcaption>
+</figure>
 
 A second, scaled up attempt came out much better, although the details and pitch
 were still problematic:
 
-{% include image.html
-url="/assets/images/2022-12-23-blower-fan-shape/rev2.jpg"
-description="The second attempt at a propeller" %}
+<figure>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/rev2.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev2.min.jpg" alt="The second attempt at a propeller"></a>
+  <figcaption>The second attempt at a propeller</figcaption>
+</figure>
 
 However, once the popper is put back together, it becomes very clear that these
 axial fans cannot perform with very restricted airflow in the popper.
@@ -54,9 +56,10 @@ Switching to an impeller fan yielded much better results. One interesting thing
 I found was that bigger is not always better. With the RS-365SH-2080 motor that
 I've been using, I get much better results with a smaller impeller:
 
-{% include image.html
-url="/assets/images/2022-12-23-blower-fan-shape/comparison.jpg"
-description="Suction for of these two impellers" %}
+<figure>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/comparison.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/comparison.min.jpg" alt="Suction for of these two impellers"></a>
+  <figcaption>Suction for of these two impellers</figcaption>
+</figure>
 
 I measured the suction force using a kitchen scale and holding the blower as
 close as possible to the scale. These impellers are 3d printed, and

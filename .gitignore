@@ -1,5 +1,8 @@
-_site/*
-.jekyll-metadata
+_site/
+.astro/
+.direnv/
+/dist/
+/result
 .idea
 
 Thumbs.db
@@ -135,9 +138,6 @@ typings/
 
 # nuxt.js build output
 .nuxt
-
-# react / gatsby 
-public/
 
 # vuepress build output
 .vuepress/dist

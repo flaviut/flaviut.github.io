@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hardware, embedded, teardown]
 title: "ATorch DL24 electronic load reversing"
 ---
@@ -19,15 +18,17 @@ Results here are very rough and this document has not been proofread.
 
 ## Hardware
 
-{% include image.html
-  url="/assets/images/2022-09-22-dl24m-reversing/display-mcu.jpg"
-  description="the microcontroller on the front of the control board" %}
+<figure>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-mcu.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-mcu.min.jpg" alt="the microcontroller on the front of the control board"></a>
+  <figcaption>the microcontroller on the front of the control board</figcaption>
+</figure>
 
 Everything is controlled by a HDSC HC32L170 microcontroller.
 
-{% include image.html
-  url="/assets/images/2022-09-22-dl24m-reversing/display-back.jpg"
-  description="the reverse side of the control board" %}
+<figure>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-back.min.jpg" alt="the reverse side of the control board"></a>
+  <figcaption>the reverse side of the control board</figcaption>
+</figure>
 
 ### J3, unknown
 
@@ -65,9 +66,10 @@ With the top pin as pin 1,
 | 3   | PA00   | LPUART1_TXD |
 | 4   | VCC    | 3.3V        |
 
-{% include image.html
-  url="/assets/images/2022-09-22-dl24m-reversing/display-ble.jpg"
-  description="the bluetooth circuit on the control board" %}
+<figure>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-ble.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-ble.min.jpg" alt="the bluetooth circuit on the control board"></a>
+  <figcaption>the bluetooth circuit on the control board</figcaption>
+</figure>
 
 The BLE module (marked BP0D608-68A2) is by [Zhuhai Jieli Technology, a manufacturer
 of Bluetooth chips](https://electronics.stackexchange.com/a/367360/35534).
@@ -81,9 +83,10 @@ See the [method of operation](/2022/dl24m-electronics) post.
 
 ### Load board
 
-{% include image.html
-  url="/assets/images/2022-09-22-dl24m-reversing/expansion-back.jpg"
-  description="the reverse side of the control board" %}
+<figure>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/expansion-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/expansion-back.min.jpg" alt="the reverse side of the control board"></a>
+  <figcaption>the reverse side of the control board</figcaption>
+</figure>
 
 The load MOSFETs are marked IRFP264. I believe they are counterfeit, or at least
 recycled, since the markings are different on each chip & they show signs of

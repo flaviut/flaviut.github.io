@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [reverse engineering, android]
 title: "Hacking the LG ThinQ App for use with trackers blocked"
 ---

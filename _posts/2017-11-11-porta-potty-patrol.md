@@ -1,19 +1,20 @@
 ---
-layout: post
 tags: [hackathon, hackgsu, hardware]
 title: "Porta Potty Patrol: Detect dirty toilets (HackGSU F17)"
 ---
 
 
-{% include image.html
-    url="/assets/images/2017-11-11-porta-potty-patrol/logo.png" %}
+<figure>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/logo.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/logo.min.png" alt=""></a>
+</figure>
 
 I attended HackGSU again, and again had a great time and won second place! Our
 (me, Jimmy Pham, and Lee Klarich) project was a toilet stall that detects when
 it is dirty. Here's our prototype:
 
-{% include image.html
-    url="/assets/images/2017-11-11-porta-potty-patrol/prototype.jpg" %}
+<figure>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/prototype.jpg"><img src="/assets/images/2017-11-11-porta-potty-patrol/prototype.min.jpg" alt=""></a>
+</figure>
 
 The source code is [availble on GitHub][source code].
 
@@ -51,8 +52,9 @@ the [SmartBar][] ([my post][]). We used the accelerometer on the Arduino 101 to
 detect door being slammed shut (our device used a pretty hefty spring to shut
 the door). The graph from one closing looks like this:
 
-{% include image.html
-    url="/assets/images/2017-11-11-porta-potty-patrol/graph.png" %}
+<figure>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/graph.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/graph.min.png" alt=""></a>
+</figure>
 
 The physical construction of the "porta potty" was the most fun part of this
 whole thing. It was made signficantly out of repurposed trash:

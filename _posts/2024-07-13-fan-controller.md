@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [ hardware, embedded, fan, power-supply ]
 title: "Automatic fan controller (5-24V, 300mA)"
 ---
@@ -50,9 +49,10 @@ The first step is identifying where and how to mount the PTC thermistor. For the
 be quieting here, I see that there's a thermal fuse attached to this heatsink, so it is likely the
 hottest part. I will mount the thermistor here:
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/01-sensor.jpg"
-description="Sensor installation" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/01-sensor.jpg"><img src="/assets/images/2024-07-13-fan-controller/01-sensor.min.jpg" alt="Sensor installation"></a>
+  <figcaption>Sensor installation</figcaption>
+</figure>
 
 Every situation is unique. In this case, I drilled a hole in the aluminum heatsink, and used a 
 standard M3 bolt to mount the thermistor. Because alumimum is soft, the bolt was able to tap it's
@@ -62,9 +62,10 @@ skeptical it makes a difference.
 The next step is to connect all the wires. This can be done using connectors, or the wires can be
 soldered directly to the board:
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/02-module.jpg"
-description="Fan controller wiring" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/02-module.jpg"><img src="/assets/images/2024-07-13-fan-controller/02-module.min.jpg" alt="Fan controller wiring"></a>
+  <figcaption>Fan controller wiring</figcaption>
+</figure>
 
 Note the additional heatshrink insulation on the fan wires. The heatshrink was originally there,
 and was kept because the fan is placed on the high-voltage side of the power supply. This heat
@@ -74,28 +75,32 @@ Once everything was soldered in place & connected, a dab of hot glue was placed 
 to act as strain relief and prevent wire shorts from vibration. Then two layers of 18650 battery
 wrap were applied to insulate the module from the rest of the electronics.
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/03-wrap.jpg"
-description="Fully wrapped fan controller module" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/03-wrap.jpg"><img src="/assets/images/2024-07-13-fan-controller/03-wrap.min.jpg" alt="Fully wrapped fan controller module"></a>
+  <figcaption>Fully wrapped fan controller module</figcaption>
+</figure>
 
 The fan controller was hot-glued to the top of the output capacitors since they stay cool and are
 conveniently placed.
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/04-glue.jpg"
-description="Module glued in place" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/04-glue.jpg"><img src="/assets/images/2024-07-13-fan-controller/04-glue.min.jpg" alt="Module glued in place"></a>
+  <figcaption>Module glued in place</figcaption>
+</figure>
 
 A test was done operating the power supply at full load for about 10 minutes. I did this to make
 sure that the fan is still providing sufficient cooling to all components, and it turns out that it
 is:
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/05-thermal-input.jpg"
-description="Thermal image of the power supply's mains-side components" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/05-thermal-input.jpg"><img src="/assets/images/2024-07-13-fan-controller/05-thermal-input.min.jpg" alt="Thermal image of the power supply&#x27;s mains-side components"></a>
+  <figcaption>Thermal image of the power supply&#x27;s mains-side components</figcaption>
+</figure>
 
-{% include image.html
-url="/assets/images/2024-07-13-fan-controller/06-thermal-output.jpg"
-description="Thermal image of the power supply's low-side components" %}
+<figure>
+  <a href="/assets/images/2024-07-13-fan-controller/06-thermal-output.jpg"><img src="/assets/images/2024-07-13-fan-controller/06-thermal-output.min.jpg" alt="Thermal image of the power supply&#x27;s low-side components"></a>
+  <figcaption>Thermal image of the power supply&#x27;s low-side components</figcaption>
+</figure>
 
 The low-side diodes/switches are getting to a cozy but not unreasonable 82°C, while the hottest
 components overall are a cement resistor on the output at 176°C, and a inrush limiter at 162°C.

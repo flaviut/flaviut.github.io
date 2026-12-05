@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [iot, embedded, nrf52, thread]
 title: "Getting started with the nRF52 & Thread"
 ---
@@ -118,9 +117,10 @@ child
 2. Pin 1 is the pin with the red stripe. Peel the pins apart about 15-20mm and cut off pins 1, 3, 6, 7, 8, and 9.
 3. Solder the cable onto the dongle according to this image:
 
-{% include image.html
-    url="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.jpg"
-    description="Cable soldering order" %}
+<figure>
+  <a href="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.jpg"><img src="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.min.jpg" alt="Cable soldering order"></a>
+  <figcaption>Cable soldering order</figcaption>
+</figure>
 
 ### Running the debugger
 

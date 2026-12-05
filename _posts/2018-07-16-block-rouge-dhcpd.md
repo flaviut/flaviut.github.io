@@ -1,5 +1,4 @@
 ---
-layout: post
 title: Blocking rouge DHCP servers with firewalld
 tags: [networking, linux]
 ---
@@ -12,9 +11,10 @@ DHCP requests or wait for someone else to do some.
 
 You'll get some output like this:
 
-{% include image.html
-    url="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.png"
-    description="Wireshark screenshot, with the good server selected" %}
+<figure>
+  <a href="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.png"><img src="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.min.png" alt="Wireshark screenshot, with the good server selected"></a>
+  <figcaption>Wireshark screenshot, with the good server selected</figcaption>
+</figure>
 
 You'll need to figure out which of the servers is good, and which are bad.
 

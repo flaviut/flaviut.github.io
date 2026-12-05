@@ -1,14 +1,14 @@
 ---
-layout: post
 tags: [hardware]
 title: "Testing a nickel band material"
 ---
 
 I recently purchased a "pure nickel" band for use in building a battery pack.
 
-{% include image.html
-    url="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.png"
-    description="Store listing for nickel band" %}
+<figure>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.png"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.min.png" alt="Store listing for nickel band"></a>
+  <figcaption>Store listing for nickel band</figcaption>
+</figure>
 
 However, from various forum posts, I've learned that it's unlikely that these
 strips are really made up of what they claim to be made up of, so I decided to
@@ -47,9 +47,10 @@ test][].
 
 [flame test]: https://en.wikipedia.org/wiki/Flame_test
 
-{% include image.html
-    url="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.jpg"
-    description="Yellow/orange flame from nickel strip" %}
+<figure>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.min.jpg" alt="Yellow/orange flame from nickel strip"></a>
+  <figcaption>Yellow/orange flame from nickel strip</figcaption>
+</figure>
 
 The flame isn't silver-white, so it's clearly not coming from nickel. It's
 orange, which indicates either iron or sodium.
@@ -71,9 +72,10 @@ test samples on a platinum wire:
 
 After doing this, the results were very different:
 
-{% include image.html
-    url="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.jpg"
-    description="Orange flame from a cleaned nickel strip" %}
+<figure>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.min.jpg" alt="Orange flame from a cleaned nickel strip"></a>
+  <figcaption>Orange flame from a cleaned nickel strip</figcaption>
+</figure>
 
 This flame is much more clearly orange, and has no yellow tint to it, like
 it did before. The orange here clearly indicates the presence of iron.

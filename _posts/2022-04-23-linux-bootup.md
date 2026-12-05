@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [embedded, linux, performance]
 title: "Improving Klipper startup time"
 ---

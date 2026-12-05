@@ -1,0 +1,25 @@
+---
+import Site from '../../layouts/Site.astro';
+import Divider from '../../calc/Divider.svelte';
+import Worksheet from '../../calc/Worksheet.svelte';
+import { calculators } from '../../calc/catalog';
+
+export function getStaticPaths() {
+  return calculators.map((calculator) => ({
+    params: { path: calculator.path },
+    props: { calculator },
+  }));
+}
+
+const { calculator } = Astro.props;
+---
+<Site title={calculator.title} path={`/calc/${calculator.path}`}>
+  <header><h1>{calculator.title}</h1></header>
+  <article>
+    {'image' in calculator && <img src={`/assets/calculators/${calculator.image}.svg`} alt={calculator.alt}>}
+    {'intro' in calculator && <p>{calculator.intro}</p>}
+    {'reference' in calculator && <p>Equations from Texas Instruments application note <a href={calculator.reference}>{calculator.document}</a>.</p>}
+    <p>Inputs accept units and expressions, such as <code>50 / (1 ms)</code> for 50 kHz.</p>
+    {calculator.id === 'divider' ? <Divider client:load /> : <Worksheet kind={calculator.id} client:load />}
+  </article>
+</Site>

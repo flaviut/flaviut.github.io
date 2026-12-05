@@ -1,0 +1,10 @@
+---
+import Site from '../../layouts/Site.astro';
+import { calculators } from '../../calc/catalog';
+---
+<Site title="Calculators" path="/calc/">
+  <header><h1>Calculators</h1></header>
+  <ul>
+    {calculators.map(({ path, title }) => <li><a href={`/calc/${path}`}>{title}</a></li>)}
+  </ul>
+</Site>

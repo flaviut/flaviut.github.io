@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [hackathon, hackgsu, hardware]
 title: 'SmartBar: Computer-assisted curls (HackGSU S17)'
 ---
@@ -10,9 +9,10 @@ friends from [GSMST][]. We produced the [SmartBar][], a barbell which counted
 the number of reps done and measured imbalances. Our project [won the Covello
 Prize for the best sports hack][win].
 
-{% include image.html
-    url="/assets/images/2017-04-06-hackgsu-postmortem/2.jpg"
-    description="The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich" %}
+<figure>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/2.jpg"><img src="/assets/images/2017-04-06-hackgsu-postmortem/2.min.jpg" alt="The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich"></a>
+  <figcaption>The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich</figcaption>
+</figure>
 
 I had a great time, although it was incredibly draining. 3 hours of sleep in 48
 hours is not healthy--I became more irritable and less able to think, and I
@@ -46,9 +46,10 @@ accelerometer is really great, and we had no problems with noise. Kevin graphed
 the data on LibreOffice Calc, and used the graph for guidance while writing [the
 detection code][detect-source].
 
-{% include image.html
-    url="/assets/images/2017-04-06-hackgsu-postmortem/1.png"
-    description="Newer version of Kevin's graph. Note the lack of noise!" %}
+<figure>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/1.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/1.min.png" alt="Newer version of Kevin&#x27;s graph. Note the lack of noise!"></a>
+  <figcaption>Newer version of Kevin&#x27;s graph. Note the lack of noise!</figcaption>
+</figure>
 
 Cameron worked on the [Android app][android-source]. We had a lot of trouble
 with it, because none of us had ever worked on an Android app or Android
@@ -63,9 +64,10 @@ PostgreSQL. Writing the website was pretty straightforward. Even though we were
 not familiar with Flask or SQLAlchemy, we were familiar with web development in
 Python, so we didn't run into any issues.
 
-{% include image.html
-    url="/assets/images/2017-04-06-hackgsu-postmortem/3.png"
-    description="Final version of the website, loaded with random data." %}
+<figure>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/3.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/3.min.png" alt="Final version of the website, loaded with random data."></a>
+  <figcaption>Final version of the website, loaded with random data.</figcaption>
+</figure>
 
 Lee tried to set up Apache2 on the EC2 server to host the server. We spent a
 few hours trying to get that to work. We eventually just gave up and set up a

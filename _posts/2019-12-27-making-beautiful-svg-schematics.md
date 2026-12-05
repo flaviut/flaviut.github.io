@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [design, hardware]
 title: "Making beautiful SVG schematics"
 ---
@@ -7,9 +6,10 @@ title: "Making beautiful SVG schematics"
 I really enjoy the way that the following schematic looks, so I might as well
 document the process of creating it before I forget.
 
-{% include image.html
-    url="/assets/images/2019-12-27-making-beautiful-svg-schematics/schematic.svg"
-    description="Example schematic" %}
+<figure>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/schematic.svg"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/schematic.svg" alt="Example schematic"></a>
+  <figcaption>Example schematic</figcaption>
+</figure>
 
 ## Software Used
 
@@ -24,16 +24,18 @@ Export the KiCad schematic to SVG by navigating to "File" → "Plot...".
 Then select the output directory, SVG output, and output mode. Then "Plot
 Current Page" to export the SVG:
 
-{% include image.html
-    url="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.png"
-    description="Export settings" %}
+<figure>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.min.png" alt="Export settings"></a>
+  <figcaption>Export settings</figcaption>
+</figure>
 
 The, in Inkscape, open the exported SVG. Delete everything but the schematic.
 Then navigate to "File" → "Document Properties...":
 
-{% include image.html
-    url="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.png"
-    description="Document Properties in menu" %}
+<figure>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.min.png" alt="Document Properties in menu"></a>
+  <figcaption>Document Properties in menu</figcaption>
+</figure>
 
 For you, the document properties might pop up as a docked pane, but in my case
 it came up as a floating window.
@@ -41,9 +43,10 @@ it came up as a floating window.
 Click on "Resize page to content...", and then "Resize page to drawing or
 selection":
 
-{% include image.html
-    url="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.png"
-    description="Document Properties window" %}
+<figure>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.min.png" alt="Document Properties window"></a>
+  <figcaption>Document Properties window</figcaption>
+</figure>
 
 Save the SVG file.
 

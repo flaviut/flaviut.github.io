@@ -1,0 +1,82 @@
+pre, code {
+  font-family: "DejaVu Sans Mono", monospace;
+}
+
+/* Improve inline code contrast */
+:not(pre) > code {
+    background: #fcf2f2;
+    color: #70000e;
+}
+
+pre {
+  overflow: auto;
+  padding: 1em;
+}
+
+pre:not(.astro-code) { background: #f8f5ed; white-space: pre-wrap; }
+
+
+
+body {
+  margin: 40px auto;
+  max-width: 650px;
+  line-height: 1.6;
+  font-size: 18px;
+  background-image: url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAgGBggKCQgICAgJCAgJBwgHBwkJBw0HBwcIEQ4fHhEOEBAgGCIbIBYgFxAQHSsdICQlKCgoExstMSwmMCInKCYBCQkJDAsMFQ0NFSYVEBUmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJv/AABEIAMgAyAMBIgACEQEDEQH/xAAXAAEBAQEAAAAAAAAAAAAAAAAAAQIH/8QAKBABAAIAAgkFAQEAAAAAAAAAAAERIfAxQVFhcYHR4fESkaGxwQID/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDvPwsSlFIq2Uvp39SI7gzSxGaWYZBdK0gAELMZoEpFzpSs2Bp+1jZ7FIC0CxneCV3KMVqASupXZazaAzf0tkkAvqPIkxs5g1wEjwAFqzOdwNTLJagmYUL7gGIeoAJgBLlfgnOBQFFFALESk6FtJAKLANa2zGICSL6SI7ALH4lLYFBmQALLASuxCgQJyM8QLGq7pMAlzmCJUgCbInnh7FkAYotpINHRm+7V9gSSAsEnNKYadGxIkGkpYlJEJ1fJSx5BSBm5+dgCldlTEAjOJBEAFXoWrKBMQAKL6GkoDD8SfjWtAAblruDOdiRLU/zm06AqSZ4ETtBJvjyIidnFqs7VsEzpKMPgkE8kTqJxOoLQSAmOZazLJEgpZMYpmQWy062tdwJjXHNIkufdYjNgh5WpSga1M68OYATKxKTBU/gLKTOozwWK1gVzSiY2dGs6QSP2ySUxBFora1f0CQtJPyQAACREFbNq4fh5BRn74EALJUE5wBFSfbBNwN2Z0M4NAJSpeIhZUlayZFTPE4raVmgBUjwBJfdbWIBmPKz2UkGczgk3+8WrASBQDkQRniTncCz/AClEceBXUCO6mnOKTH1iCTpJjY1B6QZ+cFiEntpI/oFr2smNi5lLAiZKw3pr3U1fuDOPXBbzCzGv3ZsGoE60AsTGs8MysQBa1mzBJ2/YFdlnBIlZBIiAv6AZi9cd24Zx+DpzgFJxwkiCYviCeGrSY92cfyAbrwaM4sRO1bBbnYlRiLFglH87PbFqtWYT0bwFzxTPFQS0mJuybzqWYwu9QEeFzoYiJwxaoCZZx2fLcxr5b2ZAzwWJ3EQlATELEs0oL0C4zoAIkwKSoBa7Lx0s2nqBqyy5zpJAwzGsPKTGif0DRjR4UjxrBK7lT12tY7tqVm9AJx5LcctKxExvZmAXCfonuzjsa6AzM9FiZpYiEncC3t2XpLgjOBPH5AgzxSJztWt/wBedZyM6C+oGAkyAswkRP6sYeVitUgz6YKarNJGd4ItdlZjwC54JcZhqoT05oCFlKL6cgJTnvD1bugBCzXRIjNgLHgrBAa4fTN9NCyXACV9kxv3l8gI7LfXSQAl7cT020l52glV+gAWt52lQAVyVN+5Z5AzJTUx2YmfsFmPraQsT9J/U9sAamdvIhiP6v3xaigCIS+a+qPwDqReZISQaxzqETEFuiVpM7ASti1tLTmAudqNRnEEqRqfLN5sFoS/utICXu7NXE8WZnNpH5xBukuPkiSaBpn+v80jOK3hp44gnpwJ9yy418IBJr5wWI7bUrssWC+nusRGZIATOgzwEsFzwNJBXUExhc8TMgEkwVaY9AVMMyv8AOsoFSfGOgzJM/eAJMd8RbvdiAl/SxOAAzeKgBMY3e7anHPEAbtAA/mI1LuAQlAA47VAVL6GdAAtZtIw0bMQBLxXpgALRjqAGccOtnkAMdYAP/9k=");
+  background-size: 100px;
+  color: #0f0a01;
+  padding: 0px 10px;
+
+  font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif;
+}
+
+nav a:visited { color: #3972A5 }
+.sidebar-body {
+  text-align: right;
+  border-bottom: 1px solid #0f0a01;
+  max-width: 650px;
+}
+@media only screen and (min-width: 800px) {
+  .sidebar-wrapper {
+    position: relative;
+    left: -385px;
+    top: 12em;
+    transform: rotate(-90deg);
+  }
+  .sidebar-body {
+    position: absolute;
+    width: 30em;
+  }
+}
+
+img {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header { text-align: center; }
+
+footer {
+  font-size: 13px;
+  text-align: center;
+}
+
+a { color: #3972A5; text-decoration: none; }
+a:hover, a:visited { color: #659CBB; }
+a:hover { text-decoration: underline; }
+
+footer a { color: #777; }
+footer a:visited, footer a:hover { color: #BBB; }
+
+figcaption { font-size: 80%; text-align: center; }
+
+article p {
+  text-align: justify;
+}
+
+figure { margin-inline: 0; }
+
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: .25em .5em; border-bottom: 1px solid #ddd; }
+.table-hover tbody tr:hover { background: #fff8; }

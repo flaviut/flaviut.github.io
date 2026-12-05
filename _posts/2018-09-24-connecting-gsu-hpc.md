@@ -1,5 +1,4 @@
 ---
-layout: post
 tags: [linux, networking]
 title: "Connecting to GSU's HPC cluster from Linux"
 ---
