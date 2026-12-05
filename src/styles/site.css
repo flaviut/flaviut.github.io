@@ -4,8 +4,8 @@ pre, code {
 
 /* Improve inline code contrast */
 :not(pre) > code {
-    background: #fcf2f2;
-    color: #70000e;
+    background: light-dark(#fcf2f2, #412c2c);
+    color: light-dark(#70000e, #ffc4c8);
 }
 
 pre {
@@ -13,7 +13,10 @@ pre {
   padding: 1em;
 }
 
-pre:not(.astro-code) { background: var(--site-paper); white-space: pre-wrap; }
+pre:not(.astro-code) { background: var(--site-panel); white-space: pre-wrap; }
+
+/* Keep Dark+ tag punctuation legible against its code background. */
+.astro-code span[style="color:#808080" i] { color: #999 !important; }
 
 body {
   margin: 40px auto;
@@ -47,6 +50,9 @@ img {
   margin-right: auto;
 }
 
+/* Diagrams with fixed colors need a light surface in either theme. */
+img[src$=".svg"] { background-color: #fff; }
+
 header { text-align: center; }
 
 footer {
@@ -65,5 +71,5 @@ article p {
 figure { margin-inline: 0; }
 
 .table { width: 100%; border-collapse: collapse; }
-.table th, .table td { padding: .25em .5em; border-bottom: 1px solid #ddd; }
-.table-hover tbody tr:hover { background: #fff8; }
+.table th, .table td { padding: .25em .5em; border-bottom: 1px solid var(--site-rule); }
+.table-hover tbody tr:hover { background: var(--site-panel); }

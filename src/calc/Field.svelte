@@ -27,7 +27,15 @@
 
 <style>
   .field { display: grid; gap: .25rem; margin-bottom: .75rem; }
-  input, textarea { box-sizing: border-box; width: 100%; padding: .35em .5em; font: inherit; }
-  .error { color: #a00018; }
-  [aria-invalid="true"] { border: 1px solid #a00018; }
+  input, textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: .35em .5em;
+    font: inherit;
+    color: inherit;
+    background: var(--site-field);
+    border: 1px solid var(--site-border);
+  }
+  .error { color: var(--site-error); }
+  [aria-invalid="true"] { border-color: var(--site-error); }
 </style>

@@ -86,6 +86,17 @@
 
 <style>
   .series { display: flex; flex-wrap: wrap; gap: .5em; margin-bottom: .75em; }
-  button { padding: .2em .75em; font: inherit; cursor: pointer; }
-  button[aria-pressed="true"] { background: #3972a5; color: white; }
+  button {
+    padding: .2em .75em;
+    font: inherit;
+    cursor: pointer;
+    color: inherit;
+    background: var(--site-control);
+    border: 1px solid var(--site-border);
+  }
+  button[aria-pressed="true"] {
+    background: var(--site-link);
+    border-color: var(--site-link);
+    color: var(--site-paper);
+  }
 </style>

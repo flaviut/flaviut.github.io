@@ -18,7 +18,8 @@ Posts live in `_posts/`. Put images in `public/assets/images/` and run `make str
 
 1. Name the repo after its URL path: `gridfinity-socket-tray` → `https://flaviutamas.com/gridfinity-socket-tray/`. Use relative asset URLs (Vite: `base: './'`).
 2. Enable **Settings → Pages → GitHub Actions** and adapt the [socket tray workflow](https://github.com/flaviut/gridfinity-socket-tray/blob/main/.github/workflows/pages.yml) to publish the build. Leave the project’s custom domain blank.
-3. Set the project’s Actions variable `VITE_SHARED_SITE_ORIGIN` to `https://flaviutamas.com`. Pass it to the build as in the [Vite example](https://github.com/flaviut/gridfinity-socket-tray/blob/main/vite.config.ts). When set, load `/shared/theme.css` and `/shared/analytics.js` and link back to that origin. When unset, keep local styles and omit the tracker and backlink.
-4. Link the live site under **Projects** in [`src/pages/index.astro`](src/pages/index.astro). Follow the [published copy rule](AGENTS.md).
+3. Copy `theme.css` and `background.jpg` from [`public/shared/`](public/shared/) into the project and bundle them with its styles. Keep layout and controls in the project. Local builds and forks use the same theme without contacting this site.
+4. Set the project’s Actions variable `VITE_SHARED_SITE_ORIGIN` to `https://flaviutamas.com`. The [Vite example](https://github.com/flaviut/gridfinity-socket-tray/blob/main/vite.config.ts) uses it to load GoatCounter and add a backlink in the official build.
+5. Link the live site under **Projects** in [`src/pages/index.astro`](src/pages/index.astro). Follow the [published copy rule](AGENTS.md).
 
-Edit [`public/shared/theme.css`](public/shared/theme.css) for typography, paper, and colors; keep layout and controls in each project. [`public/shared/analytics.js`](public/shared/analytics.js) owns the GoatCounter endpoint and reports each page by path. Deploy this repo to update both assets without rebuilding the sub-sites.
+To update the theme, edit [`public/shared/theme.css`](public/shared/theme.css) here, then sync both theme files and redeploy each sub-site. To update GoatCounter, edit [`public/shared/analytics.js`](public/shared/analytics.js) and deploy this repo only.

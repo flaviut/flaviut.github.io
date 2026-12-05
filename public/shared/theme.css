@@ -1,23 +1,34 @@
 :root {
-  --site-scheme: light;
+  color-scheme: light dark;
   --site-font: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif;
-  --site-paper: #f8f5ed;
-  --site-ink: #0f0a01;
-  --site-link: #326996;
-  --site-visited: #624776;
-  --site-hover: #325978;
+  --site-paper: light-dark(#f8f5ed, #25211d);
+  --site-ink: light-dark(#0f0a01, #eee4d6);
+  --site-link: light-dark(#255d89, #9dc9ec);
+  --site-visited: light-dark(#624776, #d2b6e7);
+  --site-hover: light-dark(#244b68, #c5e4ff);
+  --site-panel: light-dark(#fffdf8, #2e2924);
+  --site-control: light-dark(#f1ebe0, #3d352d);
+  --site-field: light-dark(#fff, #211d19);
+  --site-border: light-dark(#7a6d5f, #a29280);
+  --site-rule: light-dark(#c9bcaa, #574b3f);
+  --site-error: light-dark(#a12827, #ffb5b0);
 
-  color-scheme: var(--site-scheme);
   font-family: var(--site-font);
   color: var(--site-ink);
   background-color: var(--site-paper);
   background-image: url("./background.jpg");
+  background-blend-mode: multiply;
   background-size: 100px;
 }
 
 a { color: var(--site-link); }
 a:visited { color: var(--site-visited); }
 a:hover { color: var(--site-hover); }
+
+:focus-visible {
+  outline: 2px solid var(--site-link);
+  outline-offset: 2px;
+}
 
 .site-home {
   margin-bottom: 1rem;
