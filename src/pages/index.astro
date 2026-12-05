@@ -7,17 +7,17 @@ const posts = await getPosts();
 <Site title={author} description={description} path="/">
   <article>
     <h1 id="about-me">About Me</h1>
-    <p>I'm mostly a software engineer, but I enjoy learning about pretty much anything. Most recently, that's meant various electronics.</p>
-
-    <h1 id="contact">Contact</h1>
-    <p>If you have any comments or questions about anything, please <a href="mailto:me@flaviutamas.com">feel free to email me</a>.</p>
-    <p>I also have <a href="https://github.com/flaviut/">a GitHub account</a>, where the majority of my open-source work can be found.</p>
+    <p>I do a lot of software, but I also enjoy getting my hands dirty and making things in the real world! This is my little home on the internet, keep scrolling to see some of the things I've made and some of the things I've written.</p>
 
     <h1 id="index">Index</h1>
     <ul>
       {posts.map((post) => <li>{formatDate(post.date)} - <a href={post.url}>{post.title}</a></li>)}
       <li><strong><a href="/tags">Posts by tag</a></strong></li>
     </ul>
+
+    <h1 id="contact">Contact</h1>
+    <p>If you have any comments or questions about anything, please <a href="mailto:me@flaviutamas.com">feel free to email me</a>.</p>
+    <p>I also have <a href="https://github.com/flaviut/">a GitHub account</a>, where the majority of my open-source work can be found.</p>
 
     <a href="/atom.xml">atom</a> / <a href="/rss.xml">rss</a>
   </article>
