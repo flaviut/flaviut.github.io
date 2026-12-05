@@ -37,6 +37,7 @@ const canonical = new URL(path, Astro.site);
     <main><slot /></main>
     <footer>
       &copy;{new Date().getUTCFullYear()} {author} <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+      <div>AI disclosure: I considered and physically typed every word written here</div>
     </footer>
     {import.meta.env.PROD && <script is:inline data-goatcounter="https://jwyk3kkvoj.execute-api.us-east-2.amazonaws.com/" set:html={goatcounter}></script>}
   </body>
