@@ -1,7 +1,6 @@
 ---
 import { author } from '../lib/posts';
 import '../styles/site.css';
-import goatcounter from '../lib/goatcounter.js?raw';
 
 interface Props {
   title: string;
@@ -18,6 +17,8 @@ const canonical = new URL(path, Astro.site);
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/shared/theme.css">
+    {import.meta.env.PROD && <script is:inline defer src="/shared/analytics.js"></script>}
     <meta name="google-site-verification" content="AsqTG5tMPMkv7sff7v2xI_gyiUBMwgbdmzrNR_9diJI">
     <title>{title}</title>
     {description && <meta name="description" content={description}>}
@@ -39,6 +40,5 @@ const canonical = new URL(path, Astro.site);
       &copy;{new Date().getUTCFullYear()} {author} <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
       <div>AI disclosure: I considered and physically typed every word written here</div>
     </footer>
-    {import.meta.env.PROD && <script is:inline data-goatcounter="https://jwyk3kkvoj.execute-api.us-east-2.amazonaws.com/" set:html={goatcounter}></script>}
   </body>
 </html>

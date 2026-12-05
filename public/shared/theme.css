@@ -1,0 +1,20 @@
+:root {
+  --site-scheme: light;
+  --site-font: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif;
+  --site-paper: #f8f5ed;
+  --site-ink: #0f0a01;
+  --site-link: #326996;
+  --site-visited: #624776;
+  --site-hover: #325978;
+
+  color-scheme: var(--site-scheme);
+  font-family: var(--site-font);
+  color: var(--site-ink);
+  background-color: var(--site-paper);
+  background-image: url("./background.jpg");
+  background-size: 100px;
+}
+
+a { color: var(--site-link); }
+a:visited { color: var(--site-visited); }
+a:hover { color: var(--site-hover); }

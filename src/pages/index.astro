@@ -9,6 +9,11 @@ const posts = await getPosts();
     <h1 id="about-me">About Me</h1>
     <p>I do a lot of software, but I also enjoy getting my hands dirty and making things in the real world! This is my little home on the internet, keep scrolling to see some of the things I've made and some of the things I've written.</p>
 
+    <h1 id="projects">Projects</h1>
+    <ul>
+      <li><a href="/gridfinity-socket-tray/">Gridfinity Socket Tray</a> -- Automatically generate a 3d-printable Gridfinity tray for your selected socket sets, with community-sourced presets.</li>
+    </ul>
+
     <h1 id="index">Index</h1>
     <ul>
       {posts.map((post) => <li>{formatDate(post.date)} - <a href={post.url}>{post.title}</a></li>)}

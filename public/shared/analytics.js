@@ -10,6 +10,7 @@
     'use strict';
 
     window.goatcounter = window.goatcounter || {}
+    window.goatcounter.endpoint = 'https://jwyk3kkvoj.execute-api.us-east-2.amazonaws.com/'
 
     // Load settings from data-goatcounter-settings.
     var s = document.querySelector('script[data-goatcounter]')

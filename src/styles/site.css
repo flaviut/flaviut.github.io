@@ -13,26 +13,19 @@ pre {
   padding: 1em;
 }
 
-pre:not(.astro-code) { background: #f8f5ed; white-space: pre-wrap; }
-
-
+pre:not(.astro-code) { background: var(--site-paper); white-space: pre-wrap; }
 
 body {
   margin: 40px auto;
   max-width: 650px;
   line-height: 1.6;
   font-size: 18px;
-  background-image: url("./background.jpg?inline");
-  background-size: 100px;
-  color: #0f0a01;
   padding: 0px 10px;
-
-  font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif;
 }
 
 .sidebar-body {
   text-align: right;
-  border-bottom: 1px solid #0f0a01;
+  border-bottom: 1px solid var(--site-ink);
   max-width: 650px;
 }
 @media only screen and (min-width: 800px) {
@@ -61,9 +54,6 @@ footer {
   text-align: center;
 }
 
-a { color: #326996; }
-a:visited { color: #624776; }
-a:hover { color: #325978; }
 nav a:not(:hover) { text-decoration: none; }
 
 figcaption { font-size: 80%; text-align: center; }
