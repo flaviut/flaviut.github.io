@@ -1,7 +1,7 @@
 export PATH := $(PWD)/node_modules/.bin:$(PATH)
 
 .PHONY: all
-all: min-css min-images
+all: min-css
 
 .PHONY: install
 install: install-ruby install-node
@@ -20,9 +20,6 @@ $(NODE_DEP_HASH): package.json yarn.lock
 .PHONY: install-node
 install-node: $(NODE_DEP_HASH)
 
-build-site: install-ruby $(shell find _layouts _posts _includes -type f) min-images
-	bundle exec jekyll build
-
 _includes/all.min.css: install-node build-site assets/all.css $(shell find _site -iname '*.html')
 	postcss assets/all.css -o _includes/all.min.css
 	purifycss _includes/all.min.css $(shell find _site -iname '*.html') --info -o _includes/all.min.css
@@ -40,5 +37,9 @@ IMAGES_MIN = $(patsubst %.png,%.min.png,$(IMAGES_MIN_2))
 	convert $< \( -resize "570x>" -quality 85 -strip \) $@
 %.min.png: %.png
 	convert $< \( -resize "570x>" -quality 85 -strip \) $@
-.PHONY: min-images
-min-images: $(IMAGES_MIN)
+build-site: install-ruby $(shell find _layouts _posts _includes -type f) $(IMAGES_MIN)
+	bundle exec jekyll build
+
+.PHONY: prepare-media
+prepare-media: $(IMAGES_MIN)
+	exiftool -P -overwrite_original -all= -r -ext jpg -ext jpeg -ext png -ext pdf assets
