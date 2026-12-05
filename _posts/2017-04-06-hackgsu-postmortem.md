@@ -10,7 +10,7 @@ the number of reps done and measured imbalances. Our project [won the Covello
 Prize for the best sports hack][win].
 
 <figure>
-  <a href="/assets/images/2017-04-06-hackgsu-postmortem/2.jpg"><img src="/assets/images/2017-04-06-hackgsu-postmortem/2.min.jpg" alt="The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich"></a>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/2.jpg"><img src="/assets/images/2017-04-06-hackgsu-postmortem/2.jpg" alt="The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich"></a>
   <figcaption>The SmartBar being held by M. Cole Jones of covello. Photo: Lee Klarich</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ the data on LibreOffice Calc, and used the graph for guidance while writing [the
 detection code][detect-source].
 
 <figure>
-  <a href="/assets/images/2017-04-06-hackgsu-postmortem/1.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/1.min.png" alt="Newer version of Kevin&#x27;s graph. Note the lack of noise!"></a>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/1.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/1.png" alt="Newer version of Kevin&#x27;s graph. Note the lack of noise!"></a>
   <figcaption>Newer version of Kevin&#x27;s graph. Note the lack of noise!</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ not familiar with Flask or SQLAlchemy, we were familiar with web development in
 Python, so we didn't run into any issues.
 
 <figure>
-  <a href="/assets/images/2017-04-06-hackgsu-postmortem/3.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/3.min.png" alt="Final version of the website, loaded with random data."></a>
+  <a href="/assets/images/2017-04-06-hackgsu-postmortem/3.png"><img src="/assets/images/2017-04-06-hackgsu-postmortem/3.png" alt="Final version of the website, loaded with random data."></a>
   <figcaption>Final version of the website, loaded with random data.</figcaption>
 </figure>
 

@@ -1,22 +1,27 @@
 <script lang="ts">
   import Field from './Field.svelte';
-  import { parse, result, type Field as Value } from './math';
-  import { converter, drop } from './worksheets';
+  import { result, type Field as Value } from './math';
+  import { checkVoltages, converter, drop, parseInput } from './worksheets';
 
   let { kind }: { kind: 'buck' | 'boost' | 'drop' } = $props();
   const sections = $derived(kind === 'drop' ? drop : converter(kind));
   const defaults = $derived(Object.fromEntries(
-    sections.flatMap(({ inputs = [] }) => inputs.map(({ name, unit, initial }) => [name, parse(initial, unit)])),
+    sections.flatMap(({ inputs = [] }) => inputs.map((input) => [input.name, parseInput(input.initial, input)])),
   ));
   let edits: Record<string, Value> = $state({});
-  const fields = $derived({ ...defaults, ...edits });
+  const fields = $derived.by(() => {
+    const values = { ...defaults, ...edits };
+    if (kind !== 'drop') checkVoltages(kind, values);
+    return values;
+  });
 </script>
 
 {#each sections as { title, inputs = [], results = [] }}
   <section>
     <h2>{title}</h2>
-    {#each inputs as { name, label, help, unit }}
-      <Field {name} {label} {help} {...fields[name]} update={(text) => edits[name] = parse(text, unit)} />
+    {#each inputs as input}
+      <Field name={input.name} label={input.label} help={input.help} {...fields[input.name]}
+        update={(text) => edits[input.name] = parseInput(text, input)} />
     {/each}
     {#if results.length}
       <dl>

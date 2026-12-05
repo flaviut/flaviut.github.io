@@ -5,11 +5,25 @@ export const description = "Flaviu Tamas's personal website.";
 
 export async function getPosts() {
   const entries = await getCollection('posts');
-  return entries.sort((a, b) => a.id < b.id ? 1 : -1).map((entry) => {
-    const year = entry.id.slice(0, 4);
-    const slug = entry.id.slice(11);
-    const date = new Date(`${entry.id.slice(0, 10)}T00:00:00Z`);
-    return { entry, year, slug, date, url: `/${year}/${slug}`, ...entry.data };
+  const urls = new Map<string, string>();
+
+  return entries.sort((a, b) => b.id.localeCompare(a.id)).map((entry) => {
+    const match = /^(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/.exec(entry.id);
+    if (!match) throw new Error(`Expected YYYY-MM-DD-slug.md: ${entry.id}`);
+
+    const [, day, slug] = match;
+    const date = new Date(`${day}T00:00:00Z`);
+    if (!Number.isFinite(+date) || date.toISOString().slice(0, 10) !== day) {
+      throw new Error(`Invalid post date: ${entry.id}`);
+    }
+
+    const year = day.slice(0, 4);
+    const url = `/${year}/${slug}`;
+    const first = urls.get(url);
+    if (first) throw new Error(`Duplicate post URL ${url}: ${first} and ${entry.id}`);
+    urls.set(url, entry.id);
+
+    return { entry, year, slug, date, url, ...entry.data };
   });
 }
 

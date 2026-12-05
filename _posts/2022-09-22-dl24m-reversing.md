@@ -19,14 +19,14 @@ Results here are very rough and this document has not been proofread.
 ## Hardware
 
 <figure>
-  <a href="/assets/images/2022-09-22-dl24m-reversing/display-mcu.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-mcu.min.jpg" alt="the microcontroller on the front of the control board"></a>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-mcu.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-mcu.jpg" alt="the microcontroller on the front of the control board"></a>
   <figcaption>the microcontroller on the front of the control board</figcaption>
 </figure>
 
 Everything is controlled by a HDSC HC32L170 microcontroller.
 
 <figure>
-  <a href="/assets/images/2022-09-22-dl24m-reversing/display-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-back.min.jpg" alt="the reverse side of the control board"></a>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-back.jpg" alt="the reverse side of the control board"></a>
   <figcaption>the reverse side of the control board</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ With the top pin as pin 1,
 | 4   | VCC    | 3.3V        |
 
 <figure>
-  <a href="/assets/images/2022-09-22-dl24m-reversing/display-ble.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-ble.min.jpg" alt="the bluetooth circuit on the control board"></a>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/display-ble.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/display-ble.jpg" alt="the bluetooth circuit on the control board"></a>
   <figcaption>the bluetooth circuit on the control board</figcaption>
 </figure>
 
@@ -84,7 +84,7 @@ See the [method of operation](/2022/dl24m-electronics) post.
 ### Load board
 
 <figure>
-  <a href="/assets/images/2022-09-22-dl24m-reversing/expansion-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/expansion-back.min.jpg" alt="the reverse side of the control board"></a>
+  <a href="/assets/images/2022-09-22-dl24m-reversing/expansion-back.jpg"><img src="/assets/images/2022-09-22-dl24m-reversing/expansion-back.jpg" alt="the reverse side of the control board"></a>
   <figcaption>the reverse side of the control board</figcaption>
 </figure>
 

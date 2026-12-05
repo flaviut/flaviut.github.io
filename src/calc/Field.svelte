@@ -16,11 +16,11 @@
 <div class="field">
   <label for={id}>{label}</label>
   {#if rows}
-    <textarea {id} {name} {rows} value={text} aria-describedby={describedBy} aria-invalid={!!error}
-      oninput={(event) => update(event.currentTarget.value)}></textarea>
+    <textarea {id} {name} {rows} bind:value={() => text, update} aria-describedby={describedBy}
+      aria-invalid={!!error}></textarea>
   {:else}
-    <input {id} {name} value={text} aria-describedby={describedBy} aria-invalid={!!error}
-      autocomplete="off" spellcheck={false} oninput={(event) => update(event.currentTarget.value)}>
+    <input {id} {name} bind:value={() => text, update} aria-describedby={describedBy} aria-invalid={!!error}
+      autocomplete="off" spellcheck={false}>
   {/if}
   {#if help || error}<small id={`${id}-hint`} class:error>{error || help}</small>{/if}
 </div>

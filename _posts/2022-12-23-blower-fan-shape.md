@@ -11,7 +11,7 @@ The popcorn popper's fan is a small impeller on a 12V DC motor. The heating
 element is used as a voltage divider to supply the motor.
 
 <figure>
-  <a href="/assets/images/2022-12-23-blower-fan-shape/original.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/original.min.jpg" alt="The original impeller and (damaged) fan housing"></a>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/original.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/original.jpg" alt="The original impeller and (damaged) fan housing"></a>
   <figcaption>The original impeller and (damaged) fan housing</figcaption>
 </figure>
 
@@ -24,7 +24,7 @@ fine a pitch, and details too difficult to print.
 [goe244-il]: http://airfoiltools.com/airfoil/details?airfoil=goe244-il
 
 <figure>
-  <a href="/assets/images/2022-12-23-blower-fan-shape/rev1.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev1.min.jpg" alt="The first attempt at a propeller"></a>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/rev1.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev1.jpg" alt="The first attempt at a propeller"></a>
   <figcaption>The first attempt at a propeller</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ A second, scaled up attempt came out much better, although the details and pitch
 were still problematic:
 
 <figure>
-  <a href="/assets/images/2022-12-23-blower-fan-shape/rev2.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev2.min.jpg" alt="The second attempt at a propeller"></a>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/rev2.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/rev2.jpg" alt="The second attempt at a propeller"></a>
   <figcaption>The second attempt at a propeller</figcaption>
 </figure>
 
@@ -57,7 +57,7 @@ I found was that bigger is not always better. With the RS-365SH-2080 motor that
 I've been using, I get much better results with a smaller impeller:
 
 <figure>
-  <a href="/assets/images/2022-12-23-blower-fan-shape/comparison.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/comparison.min.jpg" alt="Suction for of these two impellers"></a>
+  <a href="/assets/images/2022-12-23-blower-fan-shape/comparison.jpg"><img src="/assets/images/2022-12-23-blower-fan-shape/comparison.jpg" alt="Suction for of these two impellers"></a>
   <figcaption>Suction for of these two impellers</figcaption>
 </figure>
 

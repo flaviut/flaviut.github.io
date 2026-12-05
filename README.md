@@ -12,4 +12,4 @@ npm run dev
 
 Push to `master` to publish to GitHub Pages.
 
-Posts live in `_posts/`. Put post images in `public/assets/images/` and run `make prepare-media` in the dev shell to generate previews and strip metadata.
+Posts live in `_posts/`. Put images in `public/assets/images/` and run `make strip-metadata` in the dev shell before committing.

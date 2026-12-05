@@ -25,11 +25,11 @@ So the only way to get that data is to reverse-engineer the board and modify
 the software to do what I need to get the data into Home Assistant.
 
 <figure>
-  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/front.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/front.min.jpg" alt="Photo of the front of the board, click for high-res"></a>
+  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/front.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/front.jpg" alt="Photo of the front of the board, click for high-res"></a>
   <figcaption>Photo of the front of the board, click for high-res</figcaption>
 </figure>
 <figure>
-  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/back.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/back.min.jpg" alt="Photo of the back of the board, click for high-res"></a>
+  <a href="/assets/images/2021-07-28-reversing-emporia-vue-2/back.jpg"><img src="/assets/images/2021-07-28-reversing-emporia-vue-2/back.jpg" alt="Photo of the back of the board, click for high-res"></a>
   <figcaption>Photo of the back of the board, click for high-res</figcaption>
 </figure>
 

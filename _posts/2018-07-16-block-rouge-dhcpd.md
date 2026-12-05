@@ -12,7 +12,7 @@ DHCP requests or wait for someone else to do some.
 You'll get some output like this:
 
 <figure>
-  <a href="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.png"><img src="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.min.png" alt="Wireshark screenshot, with the good server selected"></a>
+  <a href="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.png"><img src="/assets/images/2018-07-16-block-rouge-dhcpd/wireshark.png" alt="Wireshark screenshot, with the good server selected"></a>
   <figcaption>Wireshark screenshot, with the good server selected</figcaption>
 </figure>
 

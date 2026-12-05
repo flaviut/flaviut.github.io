@@ -30,62 +30,62 @@ power supply. I've focused on the control electronics.
 ## Photos
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/front.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/front.min.jpg" alt="The front control panel"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/front.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/front.jpg" alt="The front control panel"></a>
   <figcaption>The front control panel</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/fan.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/fan.min.jpg" alt="The fan, quite loud. No temperature sensor, controlled by load"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/fan.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/fan.jpg" alt="The fan, quite loud. No temperature sensor, controlled by load"></a>
   <figcaption>The fan, quite loud. No temperature sensor, controlled by load</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/power-electronics.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/power-electronics.min.jpg" alt="Portion of the power electronics"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/power-electronics.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/power-electronics.jpg" alt="Portion of the power electronics"></a>
   <figcaption>Portion of the power electronics</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/uart-to-usb.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/uart-to-usb.min.jpg" alt="The UART to USB adapter"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/uart-to-usb.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/uart-to-usb.jpg" alt="The UART to USB adapter"></a>
   <figcaption>The UART to USB adapter</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/uart-pins.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/uart-pins.min.jpg" alt="Pinout for the UART cable"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/uart-pins.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/uart-pins.jpg" alt="Pinout for the UART cable"></a>
   <figcaption>Pinout for the UART cable</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/board-front.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/board-front.min.jpg" alt="The control board front"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/board-front.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/board-front.jpg" alt="The control board front"></a>
   <figcaption>The control board front</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/board-back.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/board-back.min.jpg" alt="The control board back"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/board-back.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/board-back.jpg" alt="The control board back"></a>
   <figcaption>The control board back</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-1.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-1.min.jpg" alt="The control board back detail (1/5)"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-1.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-1.jpg" alt="The control board back detail (1/5)"></a>
   <figcaption>The control board back detail (1/5)</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-2.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-2.min.jpg" alt="The control board back detail (2/5)"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-2.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-2.jpg" alt="The control board back detail (2/5)"></a>
   <figcaption>The control board back detail (2/5)</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-3.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-3.min.jpg" alt="The control board back detail (3/5)"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-3.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-3.jpg" alt="The control board back detail (3/5)"></a>
   <figcaption>The control board back detail (3/5)</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-4.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-4.min.jpg" alt="The control board back detail (4/5)"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-4.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-4.jpg" alt="The control board back detail (4/5)"></a>
   <figcaption>The control board back detail (4/5)</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-5.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-5.min.jpg" alt="The control board back detail (5/5)"></a>
+  <a href="/assets/images/2023-07-22-rs310p-reversing/control-board-5.jpg"><img src="/assets/images/2023-07-22-rs310p-reversing/control-board-5.jpg" alt="The control board back detail (5/5)"></a>
   <figcaption>The control board back detail (5/5)</figcaption>
 </figure>
 

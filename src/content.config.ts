@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 
 export const collections = {
   posts: defineCollection({
-    loader: glob({ base: './_posts', pattern: '*.md' }),
+    loader: glob({ base: './_posts', pattern: '*.md', generateId: ({ entry }) => entry }),
     schema: z.object({
       title: z.string(),
       description: z.string().optional(),

@@ -4,7 +4,7 @@ title: "Forgot to fill your water bottle? Have your phone remind you! (HackGSU S
 ---
 
 <figure>
-  <a href="/assets/images/2018-04-08-water-bottle/final.jpg"><img src="/assets/images/2018-04-08-water-bottle/final.min.jpg" alt="Our incredibly polished final product."></a>
+  <a href="/assets/images/2018-04-08-water-bottle/final.jpg"><img src="/assets/images/2018-04-08-water-bottle/final.jpg" alt="Our incredibly polished final product."></a>
   <figcaption>Our incredibly polished final product.</figcaption>
 </figure>
 

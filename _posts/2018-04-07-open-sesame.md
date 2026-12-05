@@ -13,7 +13,7 @@ Hanley, and I developed [a deadbolt that would automatically unlock the door
 when authorized users walk in front of the door][open-sesame]:
 
 <figure>
-  <a href="/assets/images/2018-04-07-open-sesame/final.jpg"><img src="/assets/images/2018-04-07-open-sesame/final.min.jpg" alt="Our final project (minus the laptop, which is just a temporary subsitute for a webcam)"></a>
+  <a href="/assets/images/2018-04-07-open-sesame/final.jpg"><img src="/assets/images/2018-04-07-open-sesame/final.jpg" alt="Our final project (minus the laptop, which is just a temporary subsitute for a webcam)"></a>
   <figcaption>Our final project (minus the laptop, which is just a temporary subsitute for a webcam)</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ first time using any CAD software, I made the bolts (blue) to hold the motor in
 and the fillet on the main frame (red):
 
 <figure>
-  <a href="/assets/images/2018-04-07-open-sesame/3d.png"><img src="/assets/images/2018-04-07-open-sesame/3d.min.png" alt="Render of our components."></a>
+  <a href="/assets/images/2018-04-07-open-sesame/3d.png"><img src="/assets/images/2018-04-07-open-sesame/3d.png" alt="Render of our components."></a>
   <figcaption>Render of our components.</figcaption>
 </figure>
 
@@ -70,19 +70,19 @@ database or backend. We did have to have the [azure secret keys][secret] on the
 frontend, but hey, it's just gonna run on my machine and I trust me.
 
 <figure>
-  <a href="/assets/images/2018-04-07-open-sesame/mp.png"><img src="/assets/images/2018-04-07-open-sesame/mp.min.png" alt="By the time I wrote this, the data was destroyed and the keys
+  <a href="/assets/images/2018-04-07-open-sesame/mp.png"><img src="/assets/images/2018-04-07-open-sesame/mp.png" alt="By the time I wrote this, the data was destroyed and the keys
     invalidated, so you&#x27;ll have to pretend this page is filled in."></a>
   <figcaption>By the time I wrote this, the data was destroyed and the keys
     invalidated, so you&#x27;ll have to pretend this page is filled in.</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2018-04-07-open-sesame/au.png"><img src="/assets/images/2018-04-07-open-sesame/au.min.png" alt="The page for adding a new user looks just fine though!"></a>
+  <a href="/assets/images/2018-04-07-open-sesame/au.png"><img src="/assets/images/2018-04-07-open-sesame/au.png" alt="The page for adding a new user looks just fine though!"></a>
   <figcaption>The page for adding a new user looks just fine though!</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2018-04-07-open-sesame/art.jpg"><img src="/assets/images/2018-04-07-open-sesame/art.min.jpg" alt="Bonus picture: Mount Vesuvius and the Bay of Naples, as
+  <a href="/assets/images/2018-04-07-open-sesame/art.jpg"><img src="/assets/images/2018-04-07-open-sesame/art.jpg" alt="Bonus picture: Mount Vesuvius and the Bay of Naples, as
     displayed at the Princeton University Art Museum."></a>
   <figcaption>Bonus picture: Mount Vesuvius and the Bay of Naples, as
     displayed at the Princeton University Art Museum.</figcaption>

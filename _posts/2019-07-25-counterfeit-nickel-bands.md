@@ -6,7 +6,7 @@ title: "Testing a nickel band material"
 I recently purchased a "pure nickel" band for use in building a battery pack.
 
 <figure>
-  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.png"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.min.png" alt="Store listing for nickel band"></a>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.png"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/listing.png" alt="Store listing for nickel band"></a>
   <figcaption>Store listing for nickel band</figcaption>
 </figure>
 
@@ -48,7 +48,7 @@ test][].
 [flame test]: https://en.wikipedia.org/wiki/Flame_test
 
 <figure>
-  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.min.jpg" alt="Yellow/orange flame from nickel strip"></a>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test.jpg" alt="Yellow/orange flame from nickel strip"></a>
   <figcaption>Yellow/orange flame from nickel strip</figcaption>
 </figure>
 
@@ -73,7 +73,7 @@ test samples on a platinum wire:
 After doing this, the results were very different:
 
 <figure>
-  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.min.jpg" alt="Orange flame from a cleaned nickel strip"></a>
+  <a href="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.jpg"><img src="/assets/images/2019-07-25-counterfeit-nickel-bands/flame-test-after.jpg" alt="Orange flame from a cleaned nickel strip"></a>
   <figcaption>Orange flame from a cleaned nickel strip</figcaption>
 </figure>
 

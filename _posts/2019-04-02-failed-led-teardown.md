@@ -16,44 +16,44 @@ Here are some shots of the power PCB after carefully removing the glass cover &
 the heat transfer potting:
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_1.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_1.min.jpg" alt="Bottom of main PCB"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_1.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_1.jpg" alt="Bottom of main PCB"></a>
   <figcaption>Bottom of main PCB</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_4.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_4.min.jpg" alt="Top of main PCB, with BJT model number"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_4.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_4.jpg" alt="Top of main PCB, with BJT model number"></a>
   <figcaption>Top of main PCB, with BJT model number</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_5.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_5.min.jpg" alt="Top of main PCB, with coupled inductor model number"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_5.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_5.jpg" alt="Top of main PCB, with coupled inductor model number"></a>
   <figcaption>Top of main PCB, with coupled inductor model number</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_7.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_7.min.jpg" alt="Side view of main PCB, with bulk capacitor model number"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_7.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_7.jpg" alt="Side view of main PCB, with bulk capacitor model number"></a>
   <figcaption>Side view of main PCB, with bulk capacitor model number</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_2.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_2.min.jpg" alt="Top of rectification PCB"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_2.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_2.jpg" alt="Top of rectification PCB"></a>
   <figcaption>Top of rectification PCB</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_3.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_3.min.jpg" alt="Bottom of rectification PCB"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_3.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_3.jpg" alt="Bottom of rectification PCB"></a>
   <figcaption>Bottom of rectification PCB</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_6.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_6.min.jpg" alt="Side view of rectification PCB, with output filter model number"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_6.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_6.jpg" alt="Side view of rectification PCB, with output filter model number"></a>
   <figcaption>Side view of rectification PCB, with output filter model number</figcaption>
 </figure>
 
 ## Cause of failure
 
 <figure>
-  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_8.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_8.min.jpg" alt="Heat discoloration of bulk capacitor heatshrink"></a>
+  <a href="/assets/images/2019-04-02-failed-led-teardown/pic_8.jpg"><img src="/assets/images/2019-04-02-failed-led-teardown/pic_8.jpg" alt="Heat discoloration of bulk capacitor heatshrink"></a>
   <figcaption>Heat discoloration of bulk capacitor heatshrink</figcaption>
 </figure>
 

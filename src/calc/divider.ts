@@ -8,13 +8,16 @@ const eSeries: Record<number, number[]> = {
 export const series = [12, 24, 48, 96];
 
 export function resistorValues(series: number, min: number, max: number) {
-  if (!(min > 0 && max >= min)) throw new Error('Use a positive range, smallest value first.');
+  // Unit conversion can round an inclusive endpoint, e.g. 8.06 kohm.
+  const lower = min - min * Number.EPSILON;
+  const upper = Math.min(max + max * Number.EPSILON, Number.MAX_VALUE);
+  if (!(lower > 0 && max > 0 && upper >= lower)) throw new Error('Use a positive range, smallest value first.');
 
   const values: number[] = [];
-  for (let decade = Math.floor(Math.log10(min)); decade <= Math.floor(Math.log10(max)); decade++) {
+  for (let decade = Math.floor(Math.log10(lower)); decade <= Math.floor(Math.log10(upper)); decade++) {
     for (const base of eSeries[series]) {
       const resistance = Number(`${base}e${decade}`);
-      if (resistance >= min && resistance <= max) values.push(resistance);
+      if (resistance >= lower && resistance <= upper) values.push(resistance);
     }
   }
   if (!values.length) throw new Error('No E-series values in this range.');

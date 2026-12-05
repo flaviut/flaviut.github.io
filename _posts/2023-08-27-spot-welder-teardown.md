@@ -12,12 +12,12 @@ It has a 2-layer board, and it's obvious it's been through quite a few testing a
 iterations.
 
 <figure>
-  <a href="/assets/images/2023-08-27-spot-welder-teardown/front.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/front.min.jpg" alt="The front of the main circuit board"></a>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/front.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/front.jpg" alt="The front of the main circuit board"></a>
   <figcaption>The front of the main circuit board</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2023-08-27-spot-welder-teardown/back.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/back.min.jpg" alt="The back of the main circuit board"></a>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/back.jpg"><img src="/assets/images/2023-08-27-spot-welder-teardown/back.jpg" alt="The back of the main circuit board"></a>
   <figcaption>The back of the main circuit board</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ There are two battery cells in parallel. They are unmarked, but the listing clai
 would come out to 2.5Ah per cell. The actual capacity seems to match the advertised capacity.
 
 <figure>
-  <a href="/assets/images/2023-08-27-spot-welder-teardown/capacity.png"><img src="/assets/images/2023-08-27-spot-welder-teardown/capacity.min.png" alt="Capacity test graph"></a>
+  <a href="/assets/images/2023-08-27-spot-welder-teardown/capacity.png"><img src="/assets/images/2023-08-27-spot-welder-teardown/capacity.png" alt="Capacity test graph"></a>
   <figcaption>Capacity test graph</figcaption>
 </figure>
 

@@ -28,7 +28,7 @@ printer chassis and moved it to the extrusion. Mounted the extrusion to the fram
 along the whole length to ensure a good bond.
 
 <figure>
-  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/lightstrip.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/lightstrip.min.jpg" alt="Close-up of the installed light strip"></a>
+  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/lightstrip.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/lightstrip.jpg" alt="Close-up of the installed light strip"></a>
   <figcaption>Close-up of the installed light strip</figcaption>
 </figure>
 
@@ -54,12 +54,12 @@ getting impatient and putting the paint on too thick, but this time I waited & i
 better.
 
 <figure>
-  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/cover.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/cover.min.jpg" alt="The fully painted front cover"></a>
+  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/cover.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/cover.jpg" alt="The fully painted front cover"></a>
   <figcaption>The fully painted front cover</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/cam.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/cam.min.jpg" alt="Camera image after these changes"></a>
+  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/cam.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/cam.jpg" alt="Camera image after these changes"></a>
   <figcaption>Camera image after these changes</figcaption>
 </figure>
 
@@ -82,6 +82,6 @@ Parts:
 - heatshrink/18650 wrap
 
 <figure>
-  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/04-glue.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/04-glue.min.jpg" alt="Fan control module in the power supply"></a>
+  <a href="/assets/images/2024-07-13-qidi-q1-pro-changes/04-glue.jpg"><img src="/assets/images/2024-07-13-qidi-q1-pro-changes/04-glue.jpg" alt="Fan control module in the power supply"></a>
   <figcaption>Fan control module in the power supply</figcaption>
 </figure>

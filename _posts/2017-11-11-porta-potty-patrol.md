@@ -5,7 +5,7 @@ title: "Porta Potty Patrol: Detect dirty toilets (HackGSU F17)"
 
 
 <figure>
-  <a href="/assets/images/2017-11-11-porta-potty-patrol/logo.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/logo.min.png" alt=""></a>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/logo.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/logo.png" alt=""></a>
 </figure>
 
 I attended HackGSU again, and again had a great time and won second place! Our
@@ -13,7 +13,7 @@ I attended HackGSU again, and again had a great time and won second place! Our
 it is dirty. Here's our prototype:
 
 <figure>
-  <a href="/assets/images/2017-11-11-porta-potty-patrol/prototype.jpg"><img src="/assets/images/2017-11-11-porta-potty-patrol/prototype.min.jpg" alt=""></a>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/prototype.jpg"><img src="/assets/images/2017-11-11-porta-potty-patrol/prototype.jpg" alt=""></a>
 </figure>
 
 The source code is [availble on GitHub][source code].
@@ -53,7 +53,7 @@ detect door being slammed shut (our device used a pretty hefty spring to shut
 the door). The graph from one closing looks like this:
 
 <figure>
-  <a href="/assets/images/2017-11-11-porta-potty-patrol/graph.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/graph.min.png" alt=""></a>
+  <a href="/assets/images/2017-11-11-porta-potty-patrol/graph.png"><img src="/assets/images/2017-11-11-porta-potty-patrol/graph.png" alt=""></a>
 </figure>
 
 The physical construction of the "porta potty" was the most fun part of this

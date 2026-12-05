@@ -50,7 +50,7 @@ be quieting here, I see that there's a thermal fuse attached to this heatsink, s
 hottest part. I will mount the thermistor here:
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/01-sensor.jpg"><img src="/assets/images/2024-07-13-fan-controller/01-sensor.min.jpg" alt="Sensor installation"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/01-sensor.jpg"><img src="/assets/images/2024-07-13-fan-controller/01-sensor.jpg" alt="Sensor installation"></a>
   <figcaption>Sensor installation</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ The next step is to connect all the wires. This can be done using connectors, or
 soldered directly to the board:
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/02-module.jpg"><img src="/assets/images/2024-07-13-fan-controller/02-module.min.jpg" alt="Fan controller wiring"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/02-module.jpg"><img src="/assets/images/2024-07-13-fan-controller/02-module.jpg" alt="Fan controller wiring"></a>
   <figcaption>Fan controller wiring</figcaption>
 </figure>
 
@@ -76,7 +76,7 @@ to act as strain relief and prevent wire shorts from vibration. Then two layers 
 wrap were applied to insulate the module from the rest of the electronics.
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/03-wrap.jpg"><img src="/assets/images/2024-07-13-fan-controller/03-wrap.min.jpg" alt="Fully wrapped fan controller module"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/03-wrap.jpg"><img src="/assets/images/2024-07-13-fan-controller/03-wrap.jpg" alt="Fully wrapped fan controller module"></a>
   <figcaption>Fully wrapped fan controller module</figcaption>
 </figure>
 
@@ -84,7 +84,7 @@ The fan controller was hot-glued to the top of the output capacitors since they 
 conveniently placed.
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/04-glue.jpg"><img src="/assets/images/2024-07-13-fan-controller/04-glue.min.jpg" alt="Module glued in place"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/04-glue.jpg"><img src="/assets/images/2024-07-13-fan-controller/04-glue.jpg" alt="Module glued in place"></a>
   <figcaption>Module glued in place</figcaption>
 </figure>
 
@@ -93,12 +93,12 @@ sure that the fan is still providing sufficient cooling to all components, and i
 is:
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/05-thermal-input.jpg"><img src="/assets/images/2024-07-13-fan-controller/05-thermal-input.min.jpg" alt="Thermal image of the power supply&#x27;s mains-side components"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/05-thermal-input.jpg"><img src="/assets/images/2024-07-13-fan-controller/05-thermal-input.jpg" alt="Thermal image of the power supply&#x27;s mains-side components"></a>
   <figcaption>Thermal image of the power supply&#x27;s mains-side components</figcaption>
 </figure>
 
 <figure>
-  <a href="/assets/images/2024-07-13-fan-controller/06-thermal-output.jpg"><img src="/assets/images/2024-07-13-fan-controller/06-thermal-output.min.jpg" alt="Thermal image of the power supply&#x27;s low-side components"></a>
+  <a href="/assets/images/2024-07-13-fan-controller/06-thermal-output.jpg"><img src="/assets/images/2024-07-13-fan-controller/06-thermal-output.jpg" alt="Thermal image of the power supply&#x27;s low-side components"></a>
   <figcaption>Thermal image of the power supply&#x27;s low-side components</figcaption>
 </figure>
 

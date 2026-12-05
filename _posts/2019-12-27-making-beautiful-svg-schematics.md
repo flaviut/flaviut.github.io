@@ -25,7 +25,7 @@ Then select the output directory, SVG output, and output mode. Then "Plot
 Current Page" to export the SVG:
 
 <figure>
-  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.min.png" alt="Export settings"></a>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step1.png" alt="Export settings"></a>
   <figcaption>Export settings</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ The, in Inkscape, open the exported SVG. Delete everything but the schematic.
 Then navigate to "File" → "Document Properties...":
 
 <figure>
-  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.min.png" alt="Document Properties in menu"></a>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step2.png" alt="Document Properties in menu"></a>
   <figcaption>Document Properties in menu</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ Click on "Resize page to content...", and then "Resize page to drawing or
 selection":
 
 <figure>
-  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.min.png" alt="Document Properties window"></a>
+  <a href="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.png"><img src="/assets/images/2019-12-27-making-beautiful-svg-schematics/step3.png" alt="Document Properties window"></a>
   <figcaption>Document Properties window</figcaption>
 </figure>
 

@@ -17,14 +17,14 @@ The first step in the process is to get the drawing from the datasheet and into
 FreeCAD, where you can then sketch over it.
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.min.png" alt="Create a new FreeCAD file"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/1-create-new-freecad.png" alt="Create a new FreeCAD file"></a>
   <figcaption>Create a new FreeCAD file</figcaption>
 </figure>
 
 So, grab a screenshot of the drawing, and create a new FreeCAD file.
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.min.png" alt="1: image mode selector; 2: import image button; 3: re-scale image button"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/2-freecad-image-mode.png" alt="1: image mode selector; 2: import image button; 3: re-scale image button"></a>
   <figcaption>1: image mode selector; 2: import image button; 3: re-scale image button</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ Then, switch into Image mode (1), and import the image (2). Select the image
 from your filesytem.
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.min.png" alt="Default settings are fine here"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/3-import-image-settings.png" alt="Default settings are fine here"></a>
   <figcaption>Default settings are fine here</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ save some work later when we add dimensions. Press the "Scale image" button
 (3), and draw the red line across the largest dimensioned line in the drawing.
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.min.png" alt="Image dimension entry form"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/4-resize-image.png" alt="Image dimension entry form"></a>
   <figcaption>Image dimension entry form</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ left side-pane.
 ## Sketching the footprint
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.min.png" alt="1: sketcher mode selector; 2: create a new sketch"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/5-enter-sketcher.png" alt="1: sketcher mode selector; 2: create a new sketch"></a>
   <figcaption>1: sketcher mode selector; 2: create a new sketch</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ KiCad.
 ## Importing into KiCad
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.min.png" alt="KiCad pad settings dialog"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/6-footprint-settings.png" alt="KiCad pad settings dialog"></a>
   <figcaption>KiCad pad settings dialog</figcaption>
 </figure>
 
@@ -101,7 +101,7 @@ type" set to "SMD", and the "Shape" to "Custom (Rect. Anchor)". Navigate to the
 "Custom Shape Primitives" tab.
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.min.png" alt="Custom pad shape configuration"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/7-add-prim.png" alt="Custom pad shape configuration"></a>
   <figcaption>Custom pad shape configuration</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ modified in a text editor.
 ### Manually type it in
 
 <figure>
-  <a href="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.min.png" alt="Manually type in the points"></a>
+  <a href="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.png"><img src="/assets/images/2019-08-11-footprint-from-drawing/8-type-it-in.png" alt="Manually type in the points"></a>
   <figcaption>Manually type in the points</figcaption>
 </figure>
 

@@ -118,7 +118,7 @@ child
 3. Solder the cable onto the dongle according to this image:
 
 <figure>
-  <a href="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.jpg"><img src="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.min.jpg" alt="Cable soldering order"></a>
+  <a href="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.jpg"><img src="/assets/images/2020-08-22-notes-getting-started-nrf52-thread/programmer-soldering.jpg" alt="Cable soldering order"></a>
   <figcaption>Cable soldering order</figcaption>
 </figure>
 

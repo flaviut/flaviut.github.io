@@ -10,7 +10,7 @@ I don't have a Sony A7ii camera, but I do have an earlier model, the Sony A7, an
 The setup:
 
 <figure>
-  <a href="/assets/images/2022-08-20-sony-a7-power-draw/setup.jpg"><img src="/assets/images/2022-08-20-sony-a7-power-draw/setup.min.jpg" alt="A photo of the test setup"></a>
+  <a href="/assets/images/2022-08-20-sony-a7-power-draw/setup.jpg"><img src="/assets/images/2022-08-20-sony-a7-power-draw/setup.jpg" alt="A photo of the test setup"></a>
   <figcaption>A photo of the test setup</figcaption>
 </figure>
 

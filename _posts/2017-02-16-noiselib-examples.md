@@ -15,7 +15,7 @@ kind of noise that it can generate. I'm particularly happy with this sample,
 "[White Noise with FBM][wnfbm-ref]": 
 
 <figure>
-  <a href="/assets/images/2017-02-16-noiselib-examples/1.png"><img src="/assets/images/2017-02-16-noiselib-examples/1.min.png" alt=""></a>
+  <a href="/assets/images/2017-02-16-noiselib-examples/1.png"><img src="/assets/images/2017-02-16-noiselib-examples/1.png" alt=""></a>
 </figure>
 
 I've never seen anything like it, although it isn't anything special. The

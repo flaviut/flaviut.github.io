@@ -11,7 +11,7 @@ So I got out my camera, set it to RAW[^1], and took a super-closeup picture of
 a sheet of paper. I got this:
 
 <figure>
-  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/initial.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/initial.min.jpeg" alt="I promise the paper grain is in there!"></a>
+  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/initial.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/initial.jpeg" alt="I promise the paper grain is in there!"></a>
   <figcaption>I promise the paper grain is in there!</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ Wavelet Decompose`). This splits the image into several levels of detail to be
 edited individually.
 
 <figure>
-  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/decompose_layers.png"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/decompose_layers.min.png" alt="Output of the wavelet decompose filter."></a>
+  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/decompose_layers.png"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/decompose_layers.png" alt="Output of the wavelet decompose filter."></a>
   <figcaption>Output of the wavelet decompose filter.</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ You'll notice that all the crazy lighting is on the "Residual" layer. So just
 get rid of that, and BAM:
 
 <figure>
-  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/clean.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/clean.min.jpeg" alt="Cleanly lit image."></a>
+  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/clean.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/clean.jpeg" alt="Cleanly lit image."></a>
   <figcaption>Cleanly lit image.</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ pictures. Here's an example where I've boosted the darks on only the
 background:
 
 <figure>
-  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/darker_blacks.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/darker_blacks.min.jpeg" alt="Effects of darkening the blacks. Residuals only sides, full image center."></a>
+  <a href="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/darker_blacks.jpeg"><img src="/assets/images/2018-06-02-tiled-textures-wavelet-decompose/darker_blacks.jpeg" alt="Effects of darkening the blacks. Residuals only sides, full image center."></a>
   <figcaption>Effects of darkening the blacks. Residuals only sides, full image center.</figcaption>
 </figure>
 

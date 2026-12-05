@@ -1,22 +1,57 @@
+import { number, parse, type Field } from './math';
+
 type Input = {
   name: string;
   label: string;
   unit: string;
   initial: string;
   help?: string;
+  range?: 'nonnegative' | 'efficiency';
 };
 
 type Result = { label: string; equation: string; help?: string };
 export type Section = { title: string; inputs?: Input[]; results?: Result[] };
+
+export function parseInput(text: string, { unit, range }: Input): Field {
+  const field = parse(text, unit);
+  if (field.error) return field;
+
+  const value = number(field);
+  if (range === 'efficiency' && !(value > 0 && value <= 1)) {
+    return { text, unit, error: 'Enter an efficiency above 0 and at most 1.' };
+  }
+  if (range === 'nonnegative' ? value < 0 : value <= 0) {
+    return { text, unit, error: range === 'nonnegative' ? 'Enter zero or a positive value.' : 'Enter a positive value.' };
+  }
+  return field;
+}
+
+export function checkVoltages(kind: 'buck' | 'boost', fields: Record<string, Field>) {
+  const out = number(fields.v_out);
+  const input = number(fields.v_in);
+  const typical = number(fields.typ_v_in);
+  const efficiency = number(fields.eff);
+
+  if (kind === 'buck' && out >= input * efficiency) {
+    fields.v_in = { text: fields.v_in.text, unit: 'V', error: 'Input voltage times efficiency must exceed output voltage.' };
+  } else if (kind === 'boost' && input >= out) {
+    fields.v_in = { text: fields.v_in.text, unit: 'V', error: 'Input voltage must be below output voltage.' };
+  }
+
+  if (kind === 'buck' ? typical <= out : typical >= out) {
+    const error = kind === 'buck' ? 'Typical input voltage must exceed output voltage.' : 'Typical input voltage must be below output voltage.';
+    fields.typ_v_in = { text: fields.typ_v_in.text, unit: 'V', error };
+  }
+}
 
 const resistance = 'resistivity * length / (pi * (diameter / 2)^2)';
 
 export const drop: Section[] = [
   { title: 'Wire characteristics', inputs: [
     { name: 'diameter', label: 'Wire diameter', unit: 'mm', initial: '1 mm' },
-    { name: 'length', label: 'Wire length', unit: 'm', initial: '1 m' },
+    { name: 'length', label: 'Wire length', unit: 'm', initial: '1 m', range: 'nonnegative' },
     { name: 'resistivity', label: 'Material resistivity', unit: 'ohm*m', initial: '1.72e-8 ohm*m', help: 'The default is for copper.' },
-    { name: 'current', label: 'Current draw', unit: 'A', initial: '1 A' },
+    { name: 'current', label: 'Current draw', unit: 'A', initial: '1 A', range: 'nonnegative' },
   ] },
   { title: 'Results', results: [
     { label: 'Wire resistance', equation: resistance },
@@ -35,6 +70,7 @@ export function converter(kind: 'buck' | 'boost'): Section[] {
       switching: 'ripple / 2 + max_i_out',
       estimatedRipple: 'ripple_factor * max_i_out',
       suggestedInductor: 'v_out * (typ_v_in - v_out) / (estimated * freq * typ_v_in)',
+      diode: 'max_i_out * (1 - duty)',
     },
     boost: {
       input: { name: 'v_in', label: 'Minimum input voltage', unit: 'V', initial: '5 V' },
@@ -44,16 +80,18 @@ export function converter(kind: 'buck' | 'boost'): Section[] {
       switching: 'ripple / 2 + max_i_out / (1 - duty)',
       estimatedRipple: 'ripple_factor * max_i_out * (v_out / typ_v_in)',
       suggestedInductor: 'typ_v_in * (v_out - typ_v_in) / (estimated * freq * v_out)',
+      diode: 'max_i_out',
     },
   };
-  const { input, output, efficiency, duty, ripple, switching, estimatedRipple, suggestedInductor } = types[kind];
+  const { input, output, efficiency, duty, ripple, switching, estimatedRipple, suggestedInductor, diode } = types[kind];
   const withDuty = (equation: string) => equation.replace(/\bduty\b/g, `(${duty})`);
+  const diodeCurrent = withDuty(diode);
 
   return [
     { title: 'Duty cycle', inputs: [
       input,
       { name: 'v_out', label: 'Output voltage', unit: 'V', initial: output },
-      { name: 'eff', label: 'Estimated efficiency', unit: '', initial: efficiency },
+      { name: 'eff', label: 'Estimated efficiency', unit: '', initial: efficiency, range: 'efficiency' },
     ], results: [{ label: 'Duty cycle', equation: duty }] },
     { title: 'Inductor ripple current', inputs: [
       { name: 'freq', label: 'Minimum switching frequency', unit: 'Hz', initial: '100 kHz' },
@@ -70,10 +108,10 @@ export function converter(kind: 'buck' | 'boost'): Section[] {
       { label: 'Estimated inductor ripple current', equation: estimatedRipple },
     ] },
     { title: 'Rectifier diode selection', inputs: [
-      { name: 'diode_vf', label: 'Diode forward voltage', unit: 'V', initial: '200 mV' },
+      { name: 'diode_vf', label: 'Diode forward voltage', unit: 'V', initial: '200 mV', range: 'nonnegative' },
     ], results: [
-      { label: 'Diode forward current', equation: withDuty('max_i_out * (1 - duty)') },
-      { label: 'Diode power dissipation', equation: 'max_i_out * diode_vf' },
+      { label: 'Average diode forward current', equation: diodeCurrent },
+      { label: 'Diode power dissipation', equation: `(${diodeCurrent}) * diode_vf` },
     ] },
   ];
 }

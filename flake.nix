@@ -19,7 +19,8 @@
                 !(builtins.elem (baseNameOf path) [ "node_modules" ".astro" "dist" "result" "_site" "vendor" ".bundle" ".idea" ]);
             };
             nodejs = pkgs.nodejs_26;
-            npmDepsHash = "sha256-21frST2bzSlHGVTaHJjiWNfrT4kietdxXtNBZ8L3nHc=";
+            nativeBuildInputs = [ pkgs.imagemagick ];
+            npmDepsHash = "sha256-QcIJdWhM+3hbuRohq3gboPakEX1d37QT4oIMxCz8Wow=";
             doCheck = true;
             checkPhase = ''
               runHook preCheck
@@ -39,7 +40,7 @@
         let pkgs = pkgsFor system;
         in {
           default = pkgs.mkShell {
-            packages = with pkgs; [ nodejs_26 gnumake imagemagick exiftool ];
+            packages = with pkgs; [ nodejs_26 gnumake imagemagick exiftool qpdf ];
             ASTRO_TELEMETRY_DISABLED = "1";
           };
         });
